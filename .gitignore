@@ -1,0 +1,11 @@
+# ビルド結果(exe と、その横の Data\ フォルダ)
+build/bin/
+
+# 画面側の依存パッケージとビルド結果
+frontend/node_modules/
+frontend/dist/
+frontend/package.json.md5
+
+# 開発・テストで MEXPLOID_DATA_DIR を向けたデータフォルダ
+Data/
+*.log

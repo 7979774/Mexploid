@@ -1,0 +1,18 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "Mexploid",
+  "outputfilename": "Mexploid",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "info": {
+    "productName": "Mexploid",
+    "productVersion": "0.1.0",
+    "comments": "Video library that tracks watch status"
+  },
+  "author": {
+    "name": "7979774",
+    "email": "192502433+7979774@users.noreply.github.com"
+  }
+}
